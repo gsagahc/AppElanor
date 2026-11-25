@@ -647,7 +647,7 @@ object FrmRelPedidosDia: TFrmRelPedidosDia
       object QRLabel7: TQRLabel
         Left = 200
         Top = 107
-        Width = 287
+        Width = 229
         Height = 23
         Frame.Color = clBlack
         Frame.DrawTop = False
@@ -658,12 +658,12 @@ object FrmRelPedidosDia: TFrmRelPedidosDia
           60.854166666666670000
           529.166666666666700000
           283.104166666666700000
-          759.354166666666700000)
+          605.895833333333300000)
         Alignment = taLeftJustify
         AlignToBand = False
         AutoSize = True
         AutoStretch = False
-        Caption = 'Relat'#243'rio de faturamento di'#225'rio'
+        Caption = 'Relat'#243'rio de faturamento'
         Color = clWhite
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clWindowText

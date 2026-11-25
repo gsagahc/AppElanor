@@ -6,7 +6,7 @@ uses
   Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms,
   Dialogs, DB, DBClient, pngextra, ComCtrls, StdCtrls, DBCtrls, Grids,
   DBGrids, ExtCtrls, IBCustomDataSet, IBQuery, Chart,
-  Series, IBSQL, DbChart,TeeProcs, TeEngine;
+  Series, IBSQL, DbChart,TeeProcs, TeEngine, DateUtils;
 
 Type TPedido = Class
      public
@@ -65,7 +65,7 @@ end;
 
 procedure TFrmConsultarPedDia.FormShow(Sender: TObject);
 begin
-  DTPickerIni.Date:=Now -5;
+  DTPickerIni.Date:=StartOfTheMonth(Date);
   DTPickerFin.Date:=Now;
 end;
 
