@@ -236,7 +236,7 @@ Var Mes, Ano: Integer;
     fTotalSegunda:Real;
 begin
   PNGBSalvarClick(self);
-  if  tFrmMensagens.Mensagem('Deseja salvar estes lançamentos e adicionar ao estoque?','Q',[mbSIM, mbNAO]) then
+  if  tFrmMensagens.Mensagem('Deseja salvar estes lançamentos e adicionar o elástico de segunda ao estoque?','Q',[mbSIM, mbNAO]) then
   begin
     CDSPerdas.DisableControls;
     //Ordenando a tabela por produto
@@ -302,7 +302,7 @@ begin
 
 
         TotalSegunda:=TotalSegunda+CDSPerdasSegunda.AsFloat;
-        AtualizarEstoque;
+        //AtualizarEstoque;
         Ano := YearOf(DTPData.Date);
         Mes := MonthOf(DTPData.Date);
        //  Mes:=Copy (CDSPerdasData.AsString ,4,2);
