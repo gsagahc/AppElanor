@@ -288,12 +288,8 @@ begin
      begin
        Caixas := CDSRomaneio.FieldByName('Quant').AsInteger;
        Numero:= Numero + 1;
-       for Indice :=0 To Caixas -1 do
-       Begin
-         StringNumeros:= StringNumeros+IntToStr(Numero) + ' ';
-       end;
        CDSRomaneio.Edit;
-       CDSRomaneioNum.AsString :=StringNumeros;
+       CDSRomaneioNum.AsString :=IntToStr(Numero);
        StringNumeros:='';
        CDSRomaneio.Post;
        CDSRomaneio.Next;
